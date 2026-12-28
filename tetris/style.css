@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: #12141c;
+  color: #e8eaf2;
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+}
+
+.game {
+  display: flex;
+  gap: 16px;
+}
+
+.board-wrap {
+  position: relative;
+  width: 304px;
+  height: 604px;
+  border: 2px solid #3a3f55;
+}
+
+#board {
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: rgba(12, 14, 22, 0.88);
+  text-align: center;
+}
+
+.overlay h1 {
+  font-size: 34px;
+}
+
+.overlay p {
+  min-height: 3em;
+  line-height: 1.5;
+  color: #b4b9cc;
+  white-space: pre-line;
+}
+
+button {
+  width: 150px;
+  padding: 11px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: #ffd43b;
+  color: #12141c;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+button.secondary {
+  border-color: #5a6080;
+  background: transparent;
+  color: #e8eaf2;
+}
+
+.panel {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.box {
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #1c1f2c;
+}
+
+.box h2,
+.stats dt {
+  font-size: 13px;
+  font-weight: normal;
+  color: #9aa0b8;
+}
+
+.box canvas {
+  display: block;
+}
+
+.stats dd {
+  margin-bottom: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3px 10px;
+  font-size: 12px;
+}
+
+.keys dd {
+  color: #9aa0b8;
+  text-align: right;
+}
